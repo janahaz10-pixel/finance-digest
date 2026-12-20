@@ -1,9 +1,21 @@
 {
   "date": "2026-12-20",
   "date_label": "Sunday, 20 December 2026",
-  "generated_at": "2026-12-20T14:06:45.367781+05:30",
+  "generated_at": "2026-12-20T23:37:54.905931+05:30",
   "articles": {
     "india-macro": [
+      {
+        "title": "India-EU FTA safeguards apple growers, opens European market for Indian farm products",
+        "summary": "India and the EU signed an agreement limiting European apple imports through quotas and safeguards. Imports capped at 50,000 tonnes face 20 per cent duty and Rs 80 minimum price. Quotas will reach 100,000 tonnes in ten years, against domestic production of 2.55 million tonnes. The EU will remove duties on Indian mangoes, spices, tea, coffee, cashew and processed fruits.",
+        "link": "https://economictimes.indiatimes.com/news/economy/agriculture/india-eu-fta-safeguards-apple-growers-opens-european-market-for-indian-farm-products/articleshow/136893769.cms",
+        "published": "Sun, 20 Dec 2026 15:51:11 +0530",
+        "source": "economictimes.indiatimes.com",
+        "id": "7e55f13585",
+        "quick_take": "India-EU FTA safeguards apple growers, opens European market for Indian farm products",
+        "simplified_article": "India and the EU signed an agreement limiting European apple imports through quotas and safeguards. Imports capped at 50,000 tonnes face 20 per cent duty and Rs 80 minimum price. Quotas will reach 100,000 tonnes in ten years, against domestic production of 2.55 million tonnes. The EU will remove duties on Indian mangoes, spices, tea, coffee, cashew and processed fruits.",
+        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
+        "key_terms": []
+      },
       {
         "title": "Exports to FTA partner countries could grow by $162 billion, add 90 million jobs: CII",
         "summary": "India's merchandise exports to major developed economies could increase by $162 billion to around $350 billion following the implementation of Free Trade Agreements (FTAs), according to a Confederation of Indian Industry (CII) analysis. The growth could support around 90 million jobs, up from 61 million in 2020, as exporters expand shipments to the US, EU, UK and Canada.",
@@ -85,18 +97,6 @@
         "id": "3d6bd50cf3",
         "quick_take": "India aims to raise Rs 1.5 lakh crore through state firms' stake sales, dividends in FY27",
         "simplified_article": "India is targeting Rs 1.5 lakh crore ($16.25 billion) in FY27 through government stake sales, dividends from state-owned companies and infrastructure investment trusts. The government expects to raise Rs 80,000 crore through disinvestment and InvIT income, while another Rs 70,000 crore will come from dividends. Geopolitical tensions, weaker oil revenues and higher energy costs pose challenges to achieving the target.",
-        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
-        "key_terms": []
-      },
-      {
-        "title": "DIPAM targets Rs 1.5 lakh crore from disinvestment, dividends and InvITs in FY27",
-        "summary": "DIPAM has mobilised ₹1.03 lakh crore this financial year against its ₹1.5 lakh crore target. Dividends contributed ₹37,025 crore, while disinvestment receipts generated ₹60,262 crore and InvITs added ₹6,367 crore. LIC's 6.5% stake sale raised ₹31,552 crore, exceeding half of disinvestment proceeds mobilised so far. Other sales covered Coal India, NHPC, SAIL and several firms, mainly through minority stake offerings.",
-        "link": "https://economictimes.indiatimes.com/news/economy/finance/dipam-targets-rs-15-lakh-crore-in-fy27-raises-over-rs-103-lakh-crore-through-disinvestment-dividends-and-invits/articleshow/136848220.cms",
-        "published": "Fri, 18 Dec 2026 15:51:33 +0530",
-        "source": "economictimes.indiatimes.com",
-        "id": "56b399e1f3",
-        "quick_take": "DIPAM targets Rs 1.5 lakh crore from disinvestment, dividends and InvITs in FY27",
-        "simplified_article": "DIPAM has mobilised ₹1.03 lakh crore this financial year against its ₹1.5 lakh crore target. Dividends contributed ₹37,025 crore, while disinvestment receipts generated ₹60,262 crore and InvITs added ₹6,367 crore. LIC's 6.5% stake sale raised ₹31,552 crore, exceeding half of disinvestment proceeds mobilised so far. Other sales covered Coal India, NHPC, SAIL and several firms, mainly through minority stake offerings.",
         "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
         "key_terms": []
       }
@@ -201,6 +201,30 @@
     ],
     "global-macro": [
       {
+        "title": "I asked an AI bot to make my phone calls. Here's what happened",
+        "summary": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+        "link": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+        "published": "Sun, 20 Dec 2026 00:40:33 GMT",
+        "source": "feeds.bbci.co.uk",
+        "id": "cdd3782e13",
+        "quick_take": "I asked an AI bot to make my phone calls. Here's what happened",
+        "simplified_article": "AI bots are making phone calls on behalf of humans in their millions - but there's a warning.",
+        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
+        "key_terms": []
+      },
+      {
+        "title": "Iran bans sale of GTA 6 over violence and nudity",
+        "summary": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+        "link": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
+        "published": "Sun, 20 Dec 2026 09:37:08 GMT",
+        "source": "feeds.bbci.co.uk",
+        "id": "d5354a9af1",
+        "quick_take": "Iran bans sale of GTA 6 over violence and nudity",
+        "simplified_article": "The country's gaming regulator says it also features \"unconventional relationships\" unsuitable for children.",
+        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
+        "key_terms": []
+      },
+      {
         "title": "Cartel of building firms overcharged for schools and hospitals, regulator says",
         "summary": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
         "link": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
@@ -237,6 +261,18 @@
         "key_terms": []
       },
       {
+        "title": "Amazon versus Walmart – the race for faster delivery",
+        "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+        "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 18 Dec 2026 00:02:50 GMT",
+        "source": "feeds.bbci.co.uk",
+        "id": "41ef0d2f75",
+        "quick_take": "Amazon versus Walmart – the race for faster delivery",
+        "simplified_article": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
+        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
+        "key_terms": []
+      },
+      {
         "title": "We have never seen this many cyber-attacks. This is why they're happening",
         "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
         "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
@@ -259,66 +295,66 @@
         "simplified_article": "The move is the third time the BoJ has lifted borrowing costs this year as it grapples with controlling inflation.",
         "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
         "key_terms": []
-      },
-      {
-        "title": "Amazon versus Walmart – the race for faster delivery",
-        "summary": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
-        "link": "https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss",
-        "published": "Fri, 18 Dec 2026 00:02:50 GMT",
-        "source": "feeds.bbci.co.uk",
-        "id": "41ef0d2f75",
-        "quick_take": "Amazon versus Walmart – the race for faster delivery",
-        "simplified_article": "The two retail giants are investing billions of dollars in speeding up delivery. Who will win?",
-        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
-        "key_terms": []
-      },
-      {
-        "title": "Can the Avengers assemble more job opportunities in the UK's film industry?",
-        "summary": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
-        "link": "https://www.bbc.co.uk/news/articles/c6vg2y7zye99o?at_medium=RSS&at_campaign=rss",
-        "published": "Fri, 18 Dec 2026 00:42:47 GMT",
-        "source": "feeds.bbci.co.uk",
-        "id": "2953c98439",
-        "quick_take": "Can the Avengers assemble more job opportunities in the UK's film industry?",
-        "simplified_article": "There are hopes this year's blockbuster productions could mean more jobs in film for young people.",
-        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
-        "key_terms": []
-      },
-      {
-        "title": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-        "summary": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
-        "link": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
-        "published": "Fri, 18 Dec 2026 07:48:21 GMT",
-        "source": "feeds.bbci.co.uk",
-        "id": "0fb33f902f",
-        "quick_take": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
-        "simplified_article": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
-        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
-        "key_terms": []
       }
     ],
     "us-global": [
       {
-        "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
-        "summary": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
-        "link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
-        "published": "Fri, 18 Dec 2026 21:26:06 GMT",
+        "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+        "summary": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
+        "link": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+        "published": "Sun, 20 Dec 2026 17:39:54 GMT",
         "source": "cnbc.com",
-        "id": "18468cac47",
-        "quick_take": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
-        "simplified_article": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
+        "id": "940e1a90a4",
+        "quick_take": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+        "simplified_article": "The bill includes language from the closely watched AI Overwatch Act, Chip Security Act and MATCH Act",
         "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
         "key_terms": []
       },
       {
-        "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
-        "summary": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
-        "link": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
-        "published": "Sat, 19 Dec 2026 14:30:01 GMT",
+        "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+        "summary": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
+        "link": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+        "published": "Sun, 20 Dec 2026 13:26:34 GMT",
         "source": "cnbc.com",
-        "id": "73db374b7c",
-        "quick_take": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
-        "simplified_article": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
+        "id": "0198a196ba",
+        "quick_take": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
+        "simplified_article": "The coalition said the drone struck liquefied petroleum gas company Khazeen in the western Saudi Arabian port city of Jeddah.",
+        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
+        "key_terms": []
+      },
+      {
+        "title": "Running shoes are booming. Wall Street isn't sold",
+        "summary": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
+        "link": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
+        "published": "Sun, 20 Dec 2026 13:00:01 GMT",
+        "source": "cnbc.com",
+        "id": "324d97f89b",
+        "quick_take": "Running shoes are booming. Wall Street isn't sold",
+        "simplified_article": "Running has been a bright spot in the footwear industry, but the stocks of some companies seeing growth in the category have lagged this year.",
+        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
+        "key_terms": []
+      },
+      {
+        "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+        "summary": "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.",
+        "link": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
+        "published": "Sun, 20 Dec 2026 12:45:45 GMT",
+        "source": "cnbc.com",
+        "id": "2057d82a97",
+        "quick_take": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+        "simplified_article": "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.",
+        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
+        "key_terms": []
+      },
+      {
+        "title": "New Berkshire buys push its Delta stake above 10%",
+        "summary": "Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter on September 30.",
+        "link": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
+        "published": "Sun, 20 Dec 2026 12:30:21 GMT",
+        "source": "cnbc.com",
+        "id": "d2164e0ad4",
+        "quick_take": "New Berkshire buys push its Delta stake above 10%",
+        "simplified_article": "Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter on September 30.",
         "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
         "key_terms": []
       },
@@ -335,62 +371,26 @@
         "key_terms": []
       },
       {
-        "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
-        "summary": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
-        "link": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
-        "published": "Sat, 19 Dec 2026 12:00:01 GMT",
+        "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
+        "summary": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
+        "link": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
+        "published": "Sat, 19 Dec 2026 14:30:01 GMT",
         "source": "cnbc.com",
-        "id": "d653ce0969",
-        "quick_take": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
-        "simplified_article": "Wall Street analysts say the Disney flywheel and increased engagement will fuel revenue tied to popular franchises, but ultimately content remains the engine.",
+        "id": "73db374b7c",
+        "quick_take": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
+        "simplified_article": "Congress could revisit retirement savings in its next session, with proposals on plan access, auto-IRAs, rollovers and emergency savings, among others.",
         "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
         "key_terms": []
       },
       {
-        "title": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-        "summary": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
-        "link": "https://www.cnbc.com/2026/12/18/micron-closes-2026-on-reassuring-note-for-ai-buildout-skeptics-remain.html",
-        "published": "Fri, 18 Dec 2026 21:27:34 GMT",
+        "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+        "summary": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
+        "link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+        "published": "Fri, 18 Dec 2026 21:26:06 GMT",
         "source": "cnbc.com",
-        "id": "54739e3a00",
-        "quick_take": "Micron offers year-end reassurance on AI buildout. But skepticism remains",
-        "simplified_article": "Micron predicted that year-over-year revenue will almost triple in the current quarter and suggested that there's no slowdown in sight.",
-        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
-        "key_terms": []
-      },
-      {
-        "title": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-        "summary": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
-        "link": "https://www.cnbc.com/2026/12/18/anthropic-stock-ipo-market-cap.html",
-        "published": "Fri, 18 Dec 2026 22:13:40 GMT",
-        "source": "cnbc.com",
-        "id": "2070423425",
-        "quick_take": "Anthropic soars 12% to close above $2 trillion market cap for the first time",
-        "simplified_article": "Anthropic carried out a record IPO in November, but trading got off to a rocky start following its Nasdaq debut.",
-        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
-        "key_terms": []
-      },
-      {
-        "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-        "summary": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
-        "link": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-        "published": "Sat, 19 Dec 2026 14:59:19 GMT",
-        "source": "cnbc.com",
-        "id": "4beed9f683",
-        "quick_take": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-        "simplified_article": "Fans are using AI to get GTA VI running on PCs in the absence of an official release, but analysts expect little impact on future sales on the platform.",
-        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
-        "key_terms": []
-      },
-      {
-        "title": "Airlines bet on the rich like never before to fuel profits for years to come",
-        "summary": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
-        "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
-        "published": "Fri, 18 Dec 2026 15:21:21 GMT",
-        "source": "cnbc.com",
-        "id": "2552c88059",
-        "quick_take": "Airlines bet on the rich like never before to fuel profits for years to come",
-        "simplified_article": "Airlines including United and Delta say premium travel is the key to steady profits in the future.",
+        "id": "18468cac47",
+        "quick_take": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+        "simplified_article": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
         "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
         "key_terms": []
       }
@@ -617,6 +617,54 @@
     ],
     "crypto": [
       {
+        "title": "How the fight against financial crime is helping criminals",
+        "summary": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk.",
+        "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Sun, 20 Dec 2026 14:00:00 +0000",
+        "source": "cointelegraph.com",
+        "id": "3627a975a2",
+        "quick_take": "How the fight against financial crime is helping criminals",
+        "simplified_article": "A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk.",
+        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
+        "key_terms": []
+      },
+      {
+        "title": "Here’s what happened in crypto today",
+        "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Sun, 20 Dec 2026 12:15:00 +0000",
+        "source": "cointelegraph.com",
+        "id": "78f7a83e38",
+        "quick_take": "Here’s what happened in crypto today",
+        "simplified_article": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
+        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
+        "key_terms": []
+      },
+      {
+        "title": "Microsoft accelerates post-quantum encryption development: Reuters",
+        "summary": "Microsoft ​will advance its transition ​to hybrid cryptography to end-2027 from 2029.",
+        "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Sun, 20 Dec 2026 11:53:00 +0000",
+        "source": "cointelegraph.com",
+        "id": "e229ab9c50",
+        "quick_take": "Microsoft accelerates post-quantum encryption development: Reuters",
+        "simplified_article": "Microsoft ​will advance its transition ​to hybrid cryptography to end-2027 from 2029.",
+        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
+        "key_terms": []
+      },
+      {
+        "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+        "summary": "Developers have scheduled two upgrades for the Hegótá fork next year",
+        "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Sun, 20 Dec 2026 09:05:00 +0000",
+        "source": "cointelegraph.com",
+        "id": "23764202d4",
+        "quick_take": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+        "simplified_article": "Developers have scheduled two upgrades for the Hegótá fork next year",
+        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
+        "key_terms": []
+      },
+      {
         "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
         "summary": "Investors 40 and above make up about 80 percent of crypto holdings in Korea.",
         "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -637,54 +685,6 @@
         "id": "ac06969696",
         "quick_take": "Binance restricts KuCoin transactions following EU sanctions",
         "simplified_article": "The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.",
-        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
-        "key_terms": []
-      },
-      {
-        "title": "Here’s what happened in crypto today",
-        "summary": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-        "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Fri, 18 Dec 2026 21:58:56 +0000",
-        "source": "cointelegraph.com",
-        "id": "78f7a83e38",
-        "quick_take": "Here’s what happened in crypto today",
-        "simplified_article": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
-        "key_terms": []
-      },
-      {
-        "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-        "summary": "The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.",
-        "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Fri, 18 Dec 2026 21:31:21 +0000",
-        "source": "cointelegraph.com",
-        "id": "4367bf2fc8",
-        "quick_take": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-        "simplified_article": "The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.",
-        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
-        "key_terms": []
-      },
-      {
-        "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-        "summary": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
-        "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Fri, 18 Dec 2026 21:09:22 +0000",
-        "source": "cointelegraph.com",
-        "id": "4b7a36a165",
-        "quick_take": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-        "simplified_article": "The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.",
-        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
-        "key_terms": []
-      },
-      {
-        "title": "French Parliament passes 2027 budget without stablecoin swap tax",
-        "summary": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.",
-        "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Fri, 18 Dec 2026 20:49:01 +0000",
-        "source": "cointelegraph.com",
-        "id": "26d5586af0",
-        "quick_take": "French Parliament passes 2027 budget without stablecoin swap tax",
-        "simplified_article": "A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.",
         "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
         "key_terms": []
       }

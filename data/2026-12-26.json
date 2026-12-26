@@ -1,9 +1,21 @@
 {
   "date": "2026-12-26",
   "date_label": "Saturday, 26 December 2026",
-  "generated_at": "2026-12-26T01:02:32.015970+05:30",
+  "generated_at": "2026-12-26T14:25:18.828839+05:30",
   "articles": {
     "india-macro": [
+      {
+        "title": "India-US trade deal: What India held on to",
+        "summary": "India’s interim trade deal with the US is presented as a way to expand market access for exporters while keeping sensitive areas such as agriculture, data localisation and energy policy protected. It also argues that the $500 billion purchase figure is an intention rather than a binding commitment, while tariff concessions could support labour-intensive exports, investment and supply-chain diversification.",
+        "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-what-india-held-on-to/articleshow/137053854.cms",
+        "published": "Sat, 26 Dec 2026 10:33:13 +0530",
+        "source": "economictimes.indiatimes.com",
+        "id": "fed793faa5",
+        "quick_take": "India-US trade deal: What India held on to",
+        "simplified_article": "India’s interim trade deal with the US is presented as a way to expand market access for exporters while keeping sensitive areas such as agriculture, data localisation and energy policy protected. It also argues that the $500 billion purchase figure is an intention rather than a binding commitment, while tariff concessions could support labour-intensive exports, investment and supply-chain diversification.",
+        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
+        "key_terms": []
+      },
       {
         "title": "Maharashtra onion farmers threaten statewide protest, demand Rs 40 per kg minimum price",
         "summary": "Maharashtra onion farmers threatened agitation next week, demanding Rs 40 per kilogram as minimum price. They sought aid for growers who sold onions at low rates during the past month. Prices fell from Rs 40-45 per kilogram in November to Rs 12-14 by December's end. The association urged reopening exports to Bangladesh and markets, citing falling shipments and policy uncertainty.",
@@ -87,21 +99,69 @@
         "simplified_article": "Petroleum excise collections rose 14 per cent to Rs 3.33 lakh crore during 2025-26 overall. This compared with Rs 2.92 lakh crore previously, while average Indian crude basket prices fell to USD 70.99 per barrel. Parliament also received current duty breakdowns, including levies on branded and unbranded petrol and diesel. The government reduced petrol and diesel excise duties by Rs 10 per litre from March 26, 2026.",
         "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
         "key_terms": []
-      },
-      {
-        "title": "India-US trade deal offers tariff relief to 40% of Indian exports but 53% face Section 301 duties: GTRI",
-        "summary": "A proposed India-US trade agreement would lower additional tariffs to 17% for covered Indian goods, but, about 53% of exports may face these duties, while 40% would remain exempt. Another seven percent may face separate security duties, while medicines, energy, electronics and selected farm products would avoid the surcharge.",
-        "link": "https://economictimes.indiatimes.com/news/economy/foreign-trade/india-us-trade-deal-offers-tariff-relief-to-40-of-indian-exports-but-53-face-section-301-duties-gtri/articleshow/136946028.cms",
-        "published": "Tue, 22 Dec 2026 15:01:31 +0530",
-        "source": "economictimes.indiatimes.com",
-        "id": "3ad2f96682",
-        "quick_take": "India-US trade deal offers tariff relief to 40% of Indian exports but 53% face Section 301 duties: GTRI",
-        "simplified_article": "A proposed India-US trade agreement would lower additional tariffs to 17% for covered Indian goods, but, about 53% of exports may face these duties, while 40% would remain exempt. Another seven percent may face separate security duties, while medicines, energy, electronics and selected farm products would avoid the surcharge.",
-        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
-        "key_terms": []
       }
     ],
     "indian-markets": [
+      {
+        "title": "Concurrent Gainers: 4 stocks gain for 5 days in a row",
+        "summary": "4 stocks from the BSE 500 index advanced in all five consecutive sessions from December 17 to December 24, delivering cumulative returns ranging from 3% to 13%.",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/137056066.cms",
+        "published": "Sat, 26 Dec 2026 12:30:41 +0530",
+        "source": "economictimes.indiatimes.com",
+        "id": "907d295e2e",
+        "quick_take": "Concurrent Gainers: 4 stocks gain for 5 days in a row",
+        "simplified_article": "4 stocks from the BSE 500 index advanced in all five consecutive sessions from December 17 to December 24, delivering cumulative returns ranging from 3% to 13%.",
+        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
+        "key_terms": []
+      },
+      {
+        "title": "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
+        "summary": "Here are the biggest laggards that have dragged the index down this year.",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms",
+        "published": "Sat, 26 Dec 2026 10:22:06 +0530",
+        "source": "economictimes.indiatimes.com",
+        "id": "cf68578b78",
+        "quick_take": "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
+        "simplified_article": "Here are the biggest laggards that have dragged the index down this year.",
+        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
+        "key_terms": []
+      },
+      {
+        "title": "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
+        "summary": "Adani Group: A nearly Rs 1.4 lakh crore rise in market value, fresh institutional investments and aggressive acquisitions powered its comeback.",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/adani-group-steals-the-dalal-street-show-leaves-tata-and-reliance-behind-in-2026/slideshow/137053682.cms",
+        "published": "Sat, 26 Dec 2026 09:50:11 +0530",
+        "source": "economictimes.indiatimes.com",
+        "id": "803b3b92bd",
+        "quick_take": "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
+        "simplified_article": "Adani Group: A nearly Rs 1.4 lakh crore rise in market value, fresh institutional investments and aggressive acquisitions powered its comeback.",
+        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
+        "key_terms": []
+      },
+      {
+        "title": "EM stocks, currencies gain as US-China trade truce extended",
+        "summary": "Emerging-market stocks and currencies rallied after an extension of the US-China trade truce eased global-commerce fears. MSCI’s emerging-market index gained 1%, while Taiwan’s shares rose 2% on technology strength. SK Hynix unveiled a $10 billion AI fund, even as chip restrictions and Nvidia tensions persisted. A weaker dollar lifted currencies, with the yuan reaching its highest level since July 2022. Turkey’s lira slipped amid slow-growth forecasts.",
+        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-china-trade-truce-lifts-emerging-market-stocks/articleshow/137052406.cms",
+        "published": "Sat, 26 Dec 2026 08:38:11 +0530",
+        "source": "economictimes.indiatimes.com",
+        "id": "5b8be1fe6a",
+        "quick_take": "EM stocks, currencies gain as US-China trade truce extended",
+        "simplified_article": "Emerging-market stocks and currencies rallied after an extension of the US-China trade truce eased global-commerce fears. MSCI’s emerging-market index gained 1%, while Taiwan’s shares rose 2% on technology strength. SK Hynix unveiled a $10 billion AI fund, even as chip restrictions and Nvidia tensions persisted. A weaker dollar lifted currencies, with the yuan reaching its highest level since July 2022. Turkey’s lira slipped amid slow-growth forecasts.",
+        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
+        "key_terms": []
+      },
+      {
+        "title": "A year of market shocks leaves Wall Street split on 2027 trades",
+        "summary": "Wall Street’s 2027 outlook is split as investors weigh inflation, interest rates and artificial intelligence investment. Economists differ on whether the Federal Reserve will raise or cut rates, while strategists debate S&P 500 targets tied to earnings, valuations and AI returns. Continued spending could support growth and fuel inflation; a pullback may weaken activity, prompt rate cuts and reshape portfolios across bonds, health care and natural gas.",
+        "link": "Lu Wang",
+        "published": "Sat, 26 Dec 2026 08:29:32 +0530",
+        "source": "economictimes.indiatimes.com",
+        "id": "f272a6b655",
+        "quick_take": "A year of market shocks leaves Wall Street split on 2027 trades",
+        "simplified_article": "Wall Street’s 2027 outlook is split as investors weigh inflation, interest rates and artificial intelligence investment. Economists differ on whether the Federal Reserve will raise or cut rates, while strategists debate S&P 500 targets tied to earnings, valuations and AI returns. Continued spending could support growth and fuel inflation; a pullback may weaken activity, prompt rate cuts and reshape portfolios across bonds, health care and natural gas.",
+        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
+        "key_terms": []
+      },
       {
         "title": "Top Nifty stocks of 2026: Eternal, Adani Ports, 8 others defy weakness as Nifty dips almost 4%",
         "summary": "Here are the 10 biggest Nifty gainers of 2026.",
@@ -137,69 +197,21 @@
         "simplified_article": "Investor interest in cybersecurity stocks has picked up amid concerns that increasingly advanced AI models could expose weaknesses in existing security systems.",
         "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
         "key_terms": []
-      },
-      {
-        "title": "Top 5 wealth destroyers of 2026 plunge up to 96% YoY: Check details",
-        "summary": "The following companies have been identified as the biggest wealth destroyers based on the percentage decline in their average market capitalisation between November 2025 and November 2026.",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/top-5-wealth-destroyers-of-2026-plunge-up-to-96-yoy-check-details/slideshow/137032677.cms",
-        "published": "Fri, 25 Dec 2026 10:00:21 +0530",
-        "source": "economictimes.indiatimes.com",
-        "id": "68be5cd675",
-        "quick_take": "Top 5 wealth destroyers of 2026 plunge up to 96% YoY: Check details",
-        "simplified_article": "The following companies have been identified as the biggest wealth destroyers based on the percentage decline in their average market capitalisation between November 2025 and November 2026.",
-        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
-        "key_terms": []
-      },
-      {
-        "title": "Japan's Nikkei falls as tech stocks mirror Wall Street losses",
-        "summary": "Japan’s Nikkei slipped 0.3% Friday as semiconductor shares mirrored overnight losses among US chip stocks. Advantest, Tokyo Electron and SoftBank Group together subtracted 196 points, more than the index’s overall 161-point decline. Still, market breadth was positive: 123 components rose, 99 fell and three were unchanged. Oil prices and bond yields lent support, with Brent near $90 per barrel.",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/japans-nikkei-falls-as-tech-stocks-mirror-wall-street-losses/articleshow/137032212.cms",
-        "published": "Fri, 25 Dec 2026 09:43:29 +0530",
-        "source": "economictimes.indiatimes.com",
-        "id": "b968dc20eb",
-        "quick_take": "Japan's Nikkei falls as tech stocks mirror Wall Street losses",
-        "simplified_article": "Japan’s Nikkei slipped 0.3% Friday as semiconductor shares mirrored overnight losses among US chip stocks. Advantest, Tokyo Electron and SoftBank Group together subtracted 196 points, more than the index’s overall 161-point decline. Still, market breadth was positive: 123 components rose, 99 fell and three were unchanged. Oil prices and bond yields lent support, with Brent near $90 per barrel.",
-        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
-        "key_terms": []
-      },
-      {
-        "title": "Rupee likely to hover near 92-94/$ as dollar stays firm: UBI",
-        "summary": "Union Bank expects the rupee to trade between 92 and 94 per dollar next month. The currency strengthened in November and December, supported by investment inflows, oil prices and sentiment. It weakened by mid-December as the dollar gained, oil rose and companies sought more foreign currency. Dollar strength, demand and intervention may limit gains, while trade developments could help the rupee recover.",
-        "link": "https://economictimes.indiatimes.com/markets/forex/rupee-likely-to-hover-near-92-94/-as-dollar-stays-firm-ubi/articleshow/137032227.cms",
-        "published": "Fri, 25 Dec 2026 09:41:15 +0530",
-        "source": "economictimes.indiatimes.com",
-        "id": "00de2f6eba",
-        "quick_take": "Rupee likely to hover near 92-94/$ as dollar stays firm: UBI",
-        "simplified_article": "Union Bank expects the rupee to trade between 92 and 94 per dollar next month. The currency strengthened in November and December, supported by investment inflows, oil prices and sentiment. It weakened by mid-December as the dollar gained, oil rose and companies sought more foreign currency. Dollar strength, demand and intervention may limit gains, while trade developments could help the rupee recover.",
-        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
-        "key_terms": []
-      },
-      {
-        "title": "China's yuan weakens as US chip curbs threaten renewed trade tensions",
-        "summary": "The yuan weakened Friday as proposed US restrictions on Chinese AI chips unsettled currency markets. China’s central bank set its daily reference rate at a near four-and-a-half-year high after the currency’s strong advance Thursday. Up nearly five per cent this year on trade surpluses and exporters converting dollars, the yuan faces pressure from a stronger dollar, widening yield gaps, trade tensions and cautious central bank policy.",
-        "link": "https://economictimes.indiatimes.com/markets/forex/chinas-yuan-weakens-as-us-chip-curbs-threaten-renewed-trade-tensions/articleshow/137032164.cms",
-        "published": "Fri, 25 Dec 2026 09:38:27 +0530",
-        "source": "economictimes.indiatimes.com",
-        "id": "02a416c65c",
-        "quick_take": "China's yuan weakens as US chip curbs threaten renewed trade tensions",
-        "simplified_article": "The yuan weakened Friday as proposed US restrictions on Chinese AI chips unsettled currency markets. China’s central bank set its daily reference rate at a near four-and-a-half-year high after the currency’s strong advance Thursday. Up nearly five per cent this year on trade surpluses and exporters converting dollars, the yuan faces pressure from a stronger dollar, widening yield gaps, trade tensions and cautious central bank policy.",
-        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
-        "key_terms": []
-      },
-      {
-        "title": "Big Short’s Michael Burry places a bet on UK housing",
-        "summary": "Investor Michael Burry has bought shares in Barratt Redrow, citing Britain's housing shortage and the challenge of building homes. He noted the stock trades at roughly 60% of tangible book value. Homebuilders have struggled under higher construction costs, interest rates and taxes, while short sellers gained as the FTSE 350 index fell about 30%. Burry expects Barratt Redrow to keep operating beyond the downturn.",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/big-shorts-michael-burry-places-a-bet-on-uk-housing/articleshow/137031581.cms",
-        "published": "Fri, 25 Dec 2026 08:41:31 +0530",
-        "source": "economictimes.indiatimes.com",
-        "id": "b15d4f2969",
-        "quick_take": "Big Short’s Michael Burry places a bet on UK housing",
-        "simplified_article": "Investor Michael Burry has bought shares in Barratt Redrow, citing Britain's housing shortage and the challenge of building homes. He noted the stock trades at roughly 60% of tangible book value. Homebuilders have struggled under higher construction costs, interest rates and taxes, while short sellers gained as the FTSE 350 index fell about 30%. Burry expects Barratt Redrow to keep operating beyond the downturn.",
-        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
-        "key_terms": []
       }
     ],
     "global-macro": [
+      {
+        "title": "China warns of global economic chaos over US chip law",
+        "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+        "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+        "published": "Fri, 25 Dec 2026 14:01:20 GMT",
+        "source": "feeds.bbci.co.uk",
+        "id": "583f584bfa",
+        "quick_take": "China warns of global economic chaos over US chip law",
+        "simplified_article": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
+        "key_terms": []
+      },
       {
         "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
         "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
@@ -249,18 +261,6 @@
         "key_terms": []
       },
       {
-        "title": "Giant airship company goes into administration",
-        "summary": "The company says it has been unable to secure the necessary funding to take it into production.",
-        "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
-        "published": "Thu, 24 Dec 2026 13:34:28 GMT",
-        "source": "feeds.bbci.co.uk",
-        "id": "83cf71cc2a",
-        "quick_take": "Giant airship company goes into administration",
-        "simplified_article": "The company says it has been unable to secure the necessary funding to take it into production.",
-        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
-        "key_terms": []
-      },
-      {
         "title": "Pet owners given more information on vet costs as reforms kick in",
         "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
         "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
@@ -285,14 +285,14 @@
         "key_terms": []
       },
       {
-        "title": "Festive 1p supermarket veg sale causes farmer fury",
-        "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
-        "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-        "published": "Tue, 22 Dec 2026 15:02:11 GMT",
+        "title": "Giant airship company goes into administration",
+        "summary": "The company says it has been unable to secure the necessary funding to take it into production.",
+        "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+        "published": "Thu, 24 Dec 2026 13:34:28 GMT",
         "source": "feeds.bbci.co.uk",
-        "id": "5af8773025",
-        "quick_take": "Festive 1p supermarket veg sale causes farmer fury",
-        "simplified_article": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
+        "id": "83cf71cc2a",
+        "quick_take": "Giant airship company goes into administration",
+        "simplified_article": "The company says it has been unable to secure the necessary funding to take it into production.",
         "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
         "key_terms": []
       }
@@ -323,6 +323,18 @@
         "key_terms": []
       },
       {
+        "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+        "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+        "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+        "published": "Sat, 26 Dec 2026 06:00:01 GMT",
+        "source": "cnbc.com",
+        "id": "1b62f6e8f1",
+        "quick_take": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+        "simplified_article": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
+        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
+        "key_terms": []
+      },
+      {
         "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
         "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
         "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
@@ -335,14 +347,26 @@
         "key_terms": []
       },
       {
-        "title": "Business is booming in the year-round Christmas town",
-        "summary": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
-        "link": "https://www.cnbc.com/2026/12/24/frankenmuth-michigan-christmas-tourism.html",
-        "published": "Thu, 24 Dec 2026 22:35:24 GMT",
+        "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+        "summary": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.",
+        "link": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
+        "published": "Fri, 25 Dec 2026 01:00:01 GMT",
         "source": "cnbc.com",
-        "id": "4d33cd072d",
-        "quick_take": "Business is booming in the year-round Christmas town",
-        "simplified_article": "Business owners have leaned into Christmas to drive tourism in Frankenmuth, Michigan. Now, the town wants to be a year-around destination.",
+        "id": "e986065b6e",
+        "quick_take": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
+        "simplified_article": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.",
+        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
+        "key_terms": []
+      },
+      {
+        "title": "Copper faces a $332 billion mining investment gap even as prices slide",
+        "summary": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
+        "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
+        "published": "Fri, 25 Dec 2026 02:26:05 GMT",
+        "source": "cnbc.com",
+        "id": "2bc41478d8",
+        "quick_take": "Copper faces a $332 billion mining investment gap even as prices slide",
+        "simplified_article": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
         "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
         "key_terms": []
       },
@@ -367,30 +391,6 @@
         "id": "a1e3bb591c",
         "quick_take": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
         "simplified_article": "The Energy Department has approved home energy rebate programs for many states since July, after a delay when the Trump administration took office.",
-        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
-        "key_terms": []
-      },
-      {
-        "title": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-        "summary": "Bitmine is down about 51% this year, while ether has fallen 48%.",
-        "link": "https://www.cnbc.com/2026/12/23/tom-lee-bitmine-pay-package.html",
-        "published": "Thu, 24 Dec 2026 13:43:10 GMT",
-        "source": "cnbc.com",
-        "id": "6f5f5b0961",
-        "quick_take": "Tom Lee defends $188 million Bitmine pay package as shares and ether suffer steep losses",
-        "simplified_article": "Bitmine is down about 51% this year, while ether has fallen 48%.",
-        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
-        "key_terms": []
-      },
-      {
-        "title": "Copper faces a $332 billion mining investment gap even as prices slide",
-        "summary": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
-        "link": "https://www.cnbc.com/2026/12/25/copper-prices-supply-mining.html",
-        "published": "Fri, 25 Dec 2026 02:26:05 GMT",
-        "source": "cnbc.com",
-        "id": "2bc41478d8",
-        "quick_take": "Copper faces a $332 billion mining investment gap even as prices slide",
-        "simplified_article": "Copper hit a one-year low in mid-December. $332 billion in new mine investment is needed to close a projected supply gap by 2050.",
         "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
         "key_terms": []
       }
@@ -495,6 +495,30 @@
     ],
     "sectors": [
       {
+        "title": "Masayoshi Son’s $500 billion data centre bet tested by unit IPO pause",
+        "summary": "SoftBank is putting on hold a plan to list its unit, SB Energy Inc., which is spearheading the development, according to people familiar with the matter. That may complicate efforts to bankroll a project that’s the centerpiece of President Donald Trump’s AI infrastructure agenda. A crucial credit backstop of as much as $105 billion from Nvidia Corp. hinges on SB Energy’s ability to finance and complete the underlying infrastructure, while SoftBank itself is grappling with rising borrowing costs.",
+        "link": "https://economictimes.indiatimes.com/tech/technology/masayoshi-sons-500-billion-data-centre-bet-tested-by-unit-ipo-pause/articleshow/137052710.cms",
+        "published": "Sat, 26 Dec 2026 09:06:37 +0530",
+        "source": "economictimes.indiatimes.com",
+        "id": "d20e7c506c",
+        "quick_take": "Masayoshi Son’s $500 billion data centre bet tested by unit IPO pause",
+        "simplified_article": "SoftBank is putting on hold a plan to list its unit, SB Energy Inc., which is spearheading the development, according to people familiar with the matter. That may complicate efforts to bankroll a project that’s the centerpiece of President Donald Trump’s AI infrastructure agenda. A crucial credit backstop of as much as $105 billion from Nvidia Corp. hinges on SB Energy’s ability to finance and complete the underlying infrastructure, while SoftBank itself is grappling with rising borrowing costs.",
+        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
+        "key_terms": []
+      },
+      {
+        "title": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says",
+        "summary": "\"Our investigations enabled us to contain the incident and establish, with a high degree of certainty, that certain data relating to payment transactions, including card details, had been stolen,\" Nexi said in the blog post dated December 21.",
+        "link": "https://economictimes.indiatimes.com/tech/technology/hackers-stole-payment-data-in-cyber-incident-at-italys-nexi-company-blog-says/articleshow/137052634.cms",
+        "published": "Sat, 26 Dec 2026 09:01:42 +0530",
+        "source": "economictimes.indiatimes.com",
+        "id": "84962ec0db",
+        "quick_take": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says",
+        "simplified_article": "\"Our investigations enabled us to contain the incident and establish, with a high degree of certainty, that certain data relating to payment transactions, including card details, had been stolen,\" Nexi said in the blog post dated December 21.",
+        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
+        "key_terms": []
+      },
+      {
         "title": "Trump orders review of offshoring of American jobs through GCCs",
         "summary": "In a memorandum issued on Thursday, Trump directed the chairman of his Council of Economic Advisers 45 days to assess the extent of job offshoring, which industries and occupations are most affected, and the impact on American employment and wages.",
         "link": "https://economictimes.indiatimes.com/tech/information-tech/trump-orders-review-of-offshoring-of-american-jobs-through-gccs/articleshow/137031720.cms",
@@ -589,33 +613,21 @@
         "simplified_article": "The ChatGPT maker in a report said it found no evidence of the incident affecting anyone outside the company, and no indication that agents had independently breached containment.",
         "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
         "key_terms": []
-      },
-      {
-        "title": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
-        "summary": "If approved by Trump, the restrictions would expand congressional oversight of AI chip exports, require companies to track chips to prevent smuggling and pressure US allies to curb exports of chipmaking equipment to China.",
-        "link": "https://economictimes.indiatimes.com/tech/technology/after-nvidia-scandal-trump-must-sign-veto-or-ignore-ai-chip-export-restrictions/articleshow/136994990.cms",
-        "published": "Thu, 24 Dec 2026 00:34:19 +0530",
-        "source": "economictimes.indiatimes.com",
-        "id": "e0f46a13ae",
-        "quick_take": "After Nvidia scandal, Trump must sign, veto or ignore AI chip export restrictions",
-        "simplified_article": "If approved by Trump, the restrictions would expand congressional oversight of AI chip exports, require companies to track chips to prevent smuggling and pressure US allies to curb exports of chipmaking equipment to China.",
-        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
-        "key_terms": []
-      },
-      {
-        "title": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
-        "summary": "Blumenthal is slated to chair a Senate subcommittee next year that is responsible for investigating misconduct across all branches of government. He is a longtime critic of the largest US tech companies and has said he will use his position to investigate wrongdoing in the industry.",
-        "link": "https://economictimes.indiatimes.com/tech/artificial-intelligence/us-senator-warns-meta-google-openai-spacex-against-whistleblower-retaliation/articleshow/136994931.cms",
-        "published": "Thu, 24 Dec 2026 00:31:38 +0530",
-        "source": "economictimes.indiatimes.com",
-        "id": "bbae7a9525",
-        "quick_take": "US senator warns Meta, Google, OpenAI, SpaceX against whistleblower retaliation",
-        "simplified_article": "Blumenthal is slated to chair a Senate subcommittee next year that is responsible for investigating misconduct across all branches of government. He is a longtime critic of the largest US tech companies and has said he will use his position to investigate wrongdoing in the industry.",
-        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
-        "key_terms": []
       }
     ],
     "crypto": [
+      {
+        "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+        "summary": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
+        "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+        "published": "Fri, 25 Dec 2026 21:50:46 +0000",
+        "source": "cointelegraph.com",
+        "id": "c39293d3e6",
+        "quick_take": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+        "simplified_article": "An onchain analysis estimates that validators holding $289 million in Ether stopped performing their duties two days before Lido disclosed the breach.",
+        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
+        "key_terms": []
+      },
       {
         "title": "Bitcoin went mainstream, but can it stay revolutionary?",
         "summary": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
@@ -673,18 +685,6 @@
         "id": "11c35c94d4",
         "quick_take": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
         "simplified_article": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
-        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
-        "key_terms": []
-      },
-      {
-        "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-        "summary": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
-        "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-        "published": "Fri, 25 Dec 2026 08:44:07 +0000",
-        "source": "cointelegraph.com",
-        "id": "904fb547c6",
-        "quick_take": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-        "simplified_article": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
         "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
         "key_terms": []
       }

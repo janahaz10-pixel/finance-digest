@@ -1,7 +1,7 @@
 {
   "date": "2026-12-27",
   "date_label": "Sunday, 27 December 2026",
-  "generated_at": "2026-12-27T00:07:25.813605+05:30",
+  "generated_at": "2026-12-27T14:44:49.302403+05:30",
   "articles": {
     "india-macro": [
       {
@@ -103,6 +103,54 @@
     ],
     "indian-markets": [
       {
+        "title": "After a forgettable 2026 for Nifty, 10 ways investors could make money in 2027",
+        "summary": "After a volatile 2026, Indian equities could find support from improving earnings, foreign investor inflows and attractive valuations in 2027. Brokerages share 10 investment strategies spanning largecaps, midcaps, banking, defence, capex, AI, consumption, commodities and exports, alongside stock picks, market targets and portfolio allocation tips.",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/after-a-forgettable-2026-for-nifty-10-ways-investors-could-make-money-in-2027/slideshow/137078531.cms",
+        "published": "Sun, 27 Dec 2026 14:16:22 +0530",
+        "source": "economictimes.indiatimes.com",
+        "id": "d29f9383bc",
+        "quick_take": "After a forgettable 2026 for Nifty, 10 ways investors could make money in 2027",
+        "simplified_article": "After a volatile 2026, Indian equities could find support from improving earnings, foreign investor inflows and attractive valuations in 2027. Brokerages share 10 investment strategies spanning largecaps, midcaps, banking, defence, capex, AI, consumption, commodities and exports, alongside stock picks, market targets and portfolio allocation tips.",
+        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
+        "key_terms": []
+      },
+      {
+        "title": "Flat market, wild year: The lesson 2026 offers for 2027",
+        "summary": "The Nifty is down just 2.3% in 2026, but investors have endured war, an oil shock, inflation and a sharp market recovery. SAMCO Group founder Jimeet Modi outlines four key signals for 2027, the sectors with catch-up potential and strategies investors can use to navigate volatility.",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/flat-market-wild-year-the-lesson-2026-offers-for-2027/articleshow/137074927.cms",
+        "published": "Sun, 27 Dec 2026 10:00:00 +0530",
+        "source": "economictimes.indiatimes.com",
+        "id": "71ece759f0",
+        "quick_take": "Flat market, wild year: The lesson 2026 offers for 2027",
+        "simplified_article": "The Nifty is down just 2.3% in 2026, but investors have endured war, an oil shock, inflation and a sharp market recovery. SAMCO Group founder Jimeet Modi outlines four key signals for 2027, the sectors with catch-up potential and strategies investors can use to navigate volatility.",
+        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
+        "key_terms": []
+      },
+      {
+        "title": "4 penny stocks plunge up to 71% in six months. Do you own any?",
+        "summary": "Four penny stocks from the BSE Smallcap index have plunged 34% to 71% over the past six months. Kalind, Motisons Jewellers, Pashupati Cotspin and Sadhana Nitro Chem feature among the worst performers in a screen of low-priced stocks with market capitalisation below Rs 1,000 crore.",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/4-penny-stocks-plunge-up-to-71-in-six-months-do-you-own-any/slideshow/137074900.cms",
+        "published": "Sun, 27 Dec 2026 09:50:35 +0530",
+        "source": "economictimes.indiatimes.com",
+        "id": "e1196d4310",
+        "quick_take": "4 penny stocks plunge up to 71% in six months. Do you own any?",
+        "simplified_article": "Four penny stocks from the BSE Smallcap index have plunged 34% to 71% over the past six months. Kalind, Motisons Jewellers, Pashupati Cotspin and Sadhana Nitro Chem feature among the worst performers in a screen of low-priced stocks with market capitalisation below Rs 1,000 crore.",
+        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
+        "key_terms": []
+      },
+      {
+        "title": "Multibaggers of 2026: 7 largecap stocks rally up to 286% in 1 year despite overall market weakness",
+        "summary": "Sensex and Nifty remain down over 3% in 2026, but seven large-cap stocks with market capitalisations above Rs 50,000 crore have delivered multibagger returns. Laurus Labs, Ather Energy, Welspun Corp, Sona BLW, Cupid, Aegis Logistics and Aditya Infotech have more than doubled investor wealth this year.",
+        "link": "https://economictimes.indiatimes.com/markets/stocks/news/multibaggers-of-2026-7-largecap-stocks-rally-up-to-286-in-1-year-despite-overall-market-weakness/slideshow/137074829.cms",
+        "published": "Sun, 27 Dec 2026 09:42:20 +0530",
+        "source": "economictimes.indiatimes.com",
+        "id": "3eaa0e48bd",
+        "quick_take": "Multibaggers of 2026: 7 largecap stocks rally up to 286% in 1 year despite overall market weakness",
+        "simplified_article": "Sensex and Nifty remain down over 3% in 2026, but seven large-cap stocks with market capitalisations above Rs 50,000 crore have delivered multibagger returns. Laurus Labs, Ather Energy, Welspun Corp, Sona BLW, Cupid, Aegis Logistics and Aditya Infotech have more than doubled investor wealth this year.",
+        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
+        "key_terms": []
+      },
+      {
         "title": "Cheers to the new year! 3 alcohol stocks to buy before welcoming 2027",
         "summary": "Karnataka’s tax reforms benefited beer and premium spirits, while Maharashtra’s lower-duty MML category pressured mass IMFL brands, it said, adding that Telangana’s payment delays highlighted working capital risks.",
         "link": "https://economictimes.indiatimes.com/markets/stocks/news/cheers-to-the-new-year-3-alcohol-stocks-to-buy-before-welcoming-2027/slideshow/137059253.cms",
@@ -147,54 +195,6 @@
         "id": "1fe221fad5",
         "quick_take": "D-Street's defence darlings! These 8 stocks rally up to 400% returns in 2026",
         "simplified_article": "The rally in defence stocks comes amid a sharp rise in domestic production and exports.",
-        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
-        "key_terms": []
-      },
-      {
-        "title": "Concurrent Gainers: 4 stocks gain for 5 days in a row",
-        "summary": "4 stocks from the BSE 500 index advanced in all five consecutive sessions from December 17 to December 24, delivering cumulative returns ranging from 3% to 13%.",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/concurrent-gainers-4-stocks-gain-for-5-days-in-a-row/slideshow/137056066.cms",
-        "published": "Sat, 26 Dec 2026 12:30:41 +0530",
-        "source": "economictimes.indiatimes.com",
-        "id": "907d295e2e",
-        "quick_take": "Concurrent Gainers: 4 stocks gain for 5 days in a row",
-        "simplified_article": "4 stocks from the BSE 500 index advanced in all five consecutive sessions from December 17 to December 24, delivering cumulative returns ranging from 3% to 13%.",
-        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
-        "key_terms": []
-      },
-      {
-        "title": "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
-        "summary": "Here are the biggest laggards that have dragged the index down this year.",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/worst-nifty-losers-of-2026-infosys-hdfc-bank-8-others-that-dragged-the-benchmark-lower-see-full-list/slideshow/137053980.cms",
-        "published": "Sat, 26 Dec 2026 10:22:06 +0530",
-        "source": "economictimes.indiatimes.com",
-        "id": "cf68578b78",
-        "quick_take": "Worst Nifty losers of 2026: Infosys, HDFC Bank, 8 others that dragged the benchmark lower. See full list",
-        "simplified_article": "Here are the biggest laggards that have dragged the index down this year.",
-        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
-        "key_terms": []
-      },
-      {
-        "title": "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
-        "summary": "Adani Group: A nearly Rs 1.4 lakh crore rise in market value, fresh institutional investments and aggressive acquisitions powered its comeback.",
-        "link": "https://economictimes.indiatimes.com/markets/stocks/news/adani-group-steals-the-dalal-street-show-leaves-tata-and-reliance-behind-in-2026/slideshow/137053682.cms",
-        "published": "Sat, 26 Dec 2026 09:50:11 +0530",
-        "source": "economictimes.indiatimes.com",
-        "id": "803b3b92bd",
-        "quick_take": "Adani Group steals the Dalal Street show, leaves Tata and Reliance behind in 2026",
-        "simplified_article": "Adani Group: A nearly Rs 1.4 lakh crore rise in market value, fresh institutional investments and aggressive acquisitions powered its comeback.",
-        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
-        "key_terms": []
-      },
-      {
-        "title": "EM stocks, currencies gain as US-China trade truce extended",
-        "summary": "Emerging-market stocks and currencies rallied after an extension of the US-China trade truce eased global-commerce fears. MSCI’s emerging-market index gained 1%, while Taiwan’s shares rose 2% on technology strength. SK Hynix unveiled a $10 billion AI fund, even as chip restrictions and Nvidia tensions persisted. A weaker dollar lifted currencies, with the yuan reaching its highest level since July 2022. Turkey’s lira slipped amid slow-growth forecasts.",
-        "link": "https://economictimes.indiatimes.com/markets/us-stocks/news/us-china-trade-truce-lifts-emerging-market-stocks/articleshow/137052406.cms",
-        "published": "Sat, 26 Dec 2026 08:38:11 +0530",
-        "source": "economictimes.indiatimes.com",
-        "id": "5b8be1fe6a",
-        "quick_take": "EM stocks, currencies gain as US-China trade truce extended",
-        "simplified_article": "Emerging-market stocks and currencies rallied after an extension of the US-China trade truce eased global-commerce fears. MSCI’s emerging-market index gained 1%, while Taiwan’s shares rose 2% on technology strength. SK Hynix unveiled a $10 billion AI fund, even as chip restrictions and Nvidia tensions persisted. A weaker dollar lifted currencies, with the yuan reaching its highest level since July 2022. Turkey’s lira slipped amid slow-growth forecasts.",
         "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
         "key_terms": []
       }
@@ -299,6 +299,30 @@
     ],
     "us-global": [
       {
+        "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+        "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
+        "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+        "published": "Sat, 26 Dec 2026 21:04:40 GMT",
+        "source": "cnbc.com",
+        "id": "0183efce9b",
+        "quick_take": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+        "simplified_article": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
+        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
+        "key_terms": []
+      },
+      {
+        "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+        "summary": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
+        "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+        "published": "Sun, 27 Dec 2026 06:00:01 GMT",
+        "source": "cnbc.com",
+        "id": "fe13ab78e1",
+        "quick_take": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+        "simplified_article": "BYD is challenging U.K. design rights for the Land Rover Defender, while Chery’s Jaecoo 7, which resembles the Evoque, has topped Britain’s new-car charts.",
+        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
+        "key_terms": []
+      },
+      {
         "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
         "summary": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
         "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
@@ -307,18 +331,6 @@
         "id": "1b62f6e8f1",
         "quick_take": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
         "simplified_article": "Syz Group’s 10 market scenarios for 2027 include a central bank cyberattack, a UBS move to Miami and weight-loss pills cutting packaged-food demand",
-        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
-        "key_terms": []
-      },
-      {
-        "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-        "summary": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
-        "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-        "published": "Sat, 26 Dec 2026 17:15:53 GMT",
-        "source": "cnbc.com",
-        "id": "0183efce9b",
-        "quick_take": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-        "simplified_article": "Cruise passengers spotted a U.S. Navy ship off Cuba on Christmas Eve as U.S. officials weighed possible military options.",
         "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
         "key_terms": []
       },
@@ -347,30 +359,6 @@
         "key_terms": []
       },
       {
-        "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-        "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
-        "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
-        "published": "Thu, 24 Dec 2026 14:18:35 GMT",
-        "source": "cnbc.com",
-        "id": "577ce970ba",
-        "quick_take": "12 anonymous executives predict the events that will shake up sports and media in 2027",
-        "simplified_article": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
-        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
-        "key_terms": []
-      },
-      {
-        "title": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
-        "summary": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.",
-        "link": "https://www.cnbc.com/2026/12/24/job-interview-ai-skills-2027.html",
-        "published": "Fri, 25 Dec 2026 01:00:01 GMT",
-        "source": "cnbc.com",
-        "id": "e986065b6e",
-        "quick_take": "Tech CEO’s top interview tip: Be ready to explain how you caught AI mistakes",
-        "simplified_article": "Spotting AI’s mistakes, handling ambiguity and continuous learning will set job candidates apart, hiring leaders say.",
-        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
-        "key_terms": []
-      },
-      {
         "title": "States launch home energy rebates after hiatus — some consumers can get $14,000 or more",
         "summary": "The Energy Department has approved home energy rebate programs for many states since July, after a delay when the Trump administration took office.",
         "link": "https://www.cnbc.com/2026/12/23/states-home-energy-rebates-rollout.html",
@@ -391,6 +379,18 @@
         "id": "8d2c65bb1a",
         "quick_take": "From ‘Home Alone’ to ‘The Santa Clause,’ what Christmas movies reveal about an insurance gap",
         "simplified_article": "Characters in popular Christmas movies endure several accidents and near misses — a seasonal reminder of the importance of disability coverage.",
+        "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
+        "key_terms": []
+      },
+      {
+        "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+        "summary": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
+        "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
+        "published": "Thu, 24 Dec 2026 14:18:35 GMT",
+        "source": "cnbc.com",
+        "id": "577ce970ba",
+        "quick_take": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+        "simplified_article": "12 anonymous media and sports executives each make one bold industry prediction for the new year.",
         "investor_impact": "AI simplification wasn't available for this story -- the original article below has the full picture.",
         "key_terms": []
       }
